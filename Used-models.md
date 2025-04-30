@@ -1,0 +1,36 @@
+**Types models:**
+
+- Stairs
+- Slab
+- Vertical Slab
+- Wall
+- Fence
+- Fence Gate
+- Door
+- Trapdoor
+- Pressure Plate
+- Button
+- End Rod
+- Lightning Rod
+- Carpet
+- Pane
+- Bars
+- Composter
+- Cauldron
+- Chest
+- Hopper
+- Lectern
+- Anvil
+- Grindstone
+- Decorated Pot
+- Flower Pot
+- Skull
+- Chain
+- Cobweb
+- Candle
+- Torch
+- Soul Torch
+- Redstone Torch
+- Lantern
+- Soul Lantern
+- Redstone Lantern
