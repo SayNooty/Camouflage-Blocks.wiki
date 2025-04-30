@@ -1,1 +1,33 @@
 # This section is responsible for information about the models used in this mod and their addition history.
+
+**Used models:**
+- Stairs
+- Slab
+- Vertical Slab
+- Wall
+- Fence
+- Fence Gate
+- Door
+- Trapdoor
+- Pressure Plate
+- Button
+- End Rod
+- Lightning Rod
+- Carpet
+- Pane
+- Bars
+- Composter
+- Cauldron
+- Chest
+- Hopper
+- Lectern
+- Anvil
+- Grindstone
+- Decorated Pot
+- Flower Pot
+- Skull
+- Chain
+- Cobweb
+- Candle
+- Torch (Classic; Soul; Redstone)
+- Lantern (Classic; Soul; Redstone)
